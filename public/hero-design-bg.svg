@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1920" y2="1080">
+      <stop offset="0%" stop-color="#e5dcca"/>
+      <stop offset="45%" stop-color="#f2ead8"/>
+      <stop offset="100%" stop-color="#d9cbb5"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#c8a86a" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#c8a86a" stop-opacity="0.08"/>
+    </linearGradient>
+    <linearGradient id="purple" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#5B3FA6" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#5B3FA6" stop-opacity="0.02"/>
+    </linearGradient>
+    <pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse">
+      <path d="M 64 0 L 0 0 0 64" fill="none" stroke="#000" stroke-opacity="0.045" stroke-width="0.5"/>
+    </pattern>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="1" fill="#000" fill-opacity="0.06"/>
+    </pattern>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#bg)"/>
+  <rect width="1920" height="1080" fill="url(#grid)"/>
+  <rect width="1920" height="1080" fill="url(#dots)"/>
+  <!-- Soft color washes -->
+  <ellipse cx="300" cy="200" rx="320" ry="240" fill="url(#gold)"/>
+  <ellipse cx="1650" cy="850" rx="380" ry="280" fill="url(#purple)"/>
+  <ellipse cx="1500" cy="300" rx="220" ry="180" fill="#c8a86a" fill-opacity="0.1"/>
+  <!-- Design canvas frame -->
+  <rect x="100" y="60" width="1720" height="960" fill="none" stroke="#000" stroke-opacity="0.07" stroke-width="1"/>
+  <line x1="960" y1="60" x2="960" y2="1020" stroke="#000" stroke-opacity="0.05" stroke-width="0.5" stroke-dasharray="8 12"/>
+  <line x1="100" y1="540" x2="1820" y2="540" stroke="#000" stroke-opacity="0.05" stroke-width="0.5" stroke-dasharray="8 12"/>
+  <!-- Logo exploration -->
+  <circle cx="260" cy="240" r="100" fill="url(#gold)"/>
+  <path d="M200 240 Q260 160 320 240 Q260 320 200 240" fill="none" stroke="#000" stroke-opacity="0.1" stroke-width="2.5"/>
+  <circle cx="260" cy="240" r="28" fill="#c8a86a" fill-opacity="0.25"/>
+  <!-- Typography specimen blocks -->
+  <rect x="1380" y="140" width="360" height="56" rx="3" fill="#000" fill-opacity="0.05"/>
+  <rect x="1380" y="220" width="280" height="14" rx="2" fill="#000" fill-opacity="0.06"/>
+  <rect x="1380" y="252" width="200" height="14" rx="2" fill="#000" fill-opacity="0.04"/>
+  <rect x="1380" y="284" width="240" height="14" rx="2" fill="#000" fill-opacity="0.03"/>
+  <text x="1400" y="182" font-family="Georgia, serif" font-size="28" fill="#000" fill-opacity="0.08">Aa Bb Cc</text>
+  <!-- Color palette -->
+  <g transform="translate(160, 740)">
+    <rect x="0" y="0" width="72" height="72" rx="36" fill="#000" fill-opacity="0.14"/>
+    <rect x="56" y="0" width="72" height="72" rx="36" fill="#c8a86a" fill-opacity="0.55"/>
+    <rect x="112" y="0" width="72" height="72" rx="36" fill="#e5dcca" stroke="#000" stroke-opacity="0.1"/>
+    <rect x="168" y="0" width="72" height="72" rx="36" fill="#5B3FA6" fill-opacity="0.35"/>
+    <rect x="224" y="0" width="72" height="72" rx="36" fill="#C4A265" fill-opacity="0.5"/>
+  </g>
+  <!-- Pen tool curves -->
+  <path d="M1480 680 C1560 580, 1700 620, 1780 760" fill="none" stroke="#c8a86a" stroke-opacity="0.4" stroke-width="2.5"/>
+  <path d="M1480 680 C1520 720, 1620 700, 1680 650" fill="none" stroke="#000" stroke-opacity="0.12" stroke-width="1" stroke-dasharray="4 6"/>
+  <circle cx="1480" cy="680" r="7" fill="#c8a86a" fill-opacity="0.55"/>
+  <circle cx="1780" cy="760" r="7" fill="#c8a86a" fill-opacity="0.55"/>
+  <circle cx="1680" cy="650" r="6" fill="none" stroke="#000" stroke-opacity="0.18" stroke-width="1.5"/>
+  <!-- Large letterforms -->
+  <text x="720" y="640" font-family="Georgia, serif" font-size="480" font-weight="300" fill="#000" fill-opacity="0.025">A</text>
+  <text x="1100" y="480" font-family="Georgia, serif" font-size="280" font-weight="300" fill="#c8a86a" fill-opacity="0.06">g</text>
+  <!-- Ruler -->
+  <g stroke="#000" stroke-opacity="0.07" stroke-width="1">
+    <line x1="60" y1="180" x2="95" y2="180"/>
+    <line x1="60" y1="380" x2="95" y2="380"/>
+    <line x1="60" y1="580" x2="95" y2="580"/>
+    <line x1="60" y1="780" x2="95" y2="780"/>
+    <line x1="60" y1="980" x2="95" y2="980"/>
+  </g>
+  <!-- Layer stack icon -->
+  <g transform="translate(1720, 180)" opacity="0.12">
+    <rect x="0" y="24" width="80" height="56" rx="4" fill="#000"/>
+    <rect x="12" y="12" width="80" height="56" rx="4" fill="#c8a86a"/>
+    <rect x="24" y="0" width="80" height="56" rx="4" fill="#000" fill-opacity="0.6"/>
+  </g>
+</svg>
